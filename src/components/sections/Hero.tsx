@@ -77,7 +77,7 @@ const MARQUEE = [
   'Commodity',
   'AG Mortgage Bank',
   'Charis MFB',
-  'Fortress Capital',
+  'Fortress Asset Management',
 ];
 
 export function Hero({ section }: { section: Section }) {

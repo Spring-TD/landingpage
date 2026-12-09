@@ -7,7 +7,7 @@ import { Footer } from '@/components/Footer';
 
 export const metadata: Metadata = {
   title: {
-    default: 'Spring — Powering the Future of Mortgages in Africa',
+    default: 'Spring — Powering the Future of Financial Services in Africa',
     template: '%s | Spring',
   },
   description:
