@@ -95,7 +95,7 @@ export function Preloader() {
               animate={{ opacity: 1 }}
               transition={{ delay: 1, duration: 0.8 }}
             >
-              Powering the future of mortgages
+              Powering the future of financial services
             </motion.p>
           </div>
         </motion.div>

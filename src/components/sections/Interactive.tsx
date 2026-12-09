@@ -111,8 +111,8 @@ export function FaqAccordion({ faqs }: { faqs: FaqData[] }) {
 /* ---------------- Contact ---------------- */
 
 const INFO = [
-  { icon: Mail, label: 'Email', value: 'partnerships@spring.ng' },
-  { icon: Building2, label: 'Careers', value: 'hr@spring.ng' },
+  { icon: Mail, label: 'Email', value: 'ops@tryspring.io' },
+  { icon: Building2, label: 'Careers', value: 'hr@tryspring.io' },
   { icon: MapPin, label: 'Headquarters', value: 'Lagos, Nigeria' },
 ];
 
