@@ -5,6 +5,7 @@ import { ArrowDown, ArrowRight } from 'lucide-react';
 import Link from 'next/link';
 import { useEffect, useRef } from 'react';
 import type { Section } from '@/lib/types';
+import { PARTNER_ANCHOR, scrollToPartner } from '../Navbar';
 
 function GoldCanvas() {
   const ref = useRef<HTMLCanvasElement>(null);
@@ -87,6 +88,14 @@ export function Hero({ section }: { section: Section }) {
   const y = useTransform(scrollYProgress, [0, 1], [0, reduce ? 0 : 160]);
   const opacity = useTransform(scrollYProgress, [0, 0.75], [1, 0]);
 
+  // Arriving from another page via the navbar's "Partner with Spring" (/#partner):
+  // wait for the hero to animate in, then centre the buttons.
+  useEffect(() => {
+    if (window.location.hash !== `#${PARTNER_ANCHOR}`) return;
+    const t = setTimeout(scrollToPartner, 600);
+    return () => clearTimeout(t);
+  }, []);
+
   const words = (section.heading || '').split(' ');
 
   return (
@@ -154,6 +163,7 @@ export function Hero({ section }: { section: Section }) {
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.9, delay: 1.05, ease: [0.22, 1, 0.36, 1] }}
+          id={PARTNER_ANCHOR}
           className="mt-10 flex flex-col items-center gap-4 sm:flex-row"
         >
           {section.cta && (
