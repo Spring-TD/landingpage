@@ -4,7 +4,7 @@ import { CmsPage } from '@/components/CmsPage';
 export const metadata: Metadata = {
   title: 'Products',
   description:
-    'Mortgage Infrastructure-as-a-Service: white-label solutions, mortgage widgets, community platforms, and data-driven analytics.',
+    'Fintech Infrastructure-as-a-Service: white-label solutions, fintech widgets, community platforms, and data-driven analytics.',
 };
 
 export default function ProductsPage() {
