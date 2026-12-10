@@ -8,6 +8,13 @@ import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import { Logo } from './Logo';
 
+export const PARTNER_ANCHOR = 'partner';
+
+/** Bring the hero's partner buttons to the middle of the screen. */
+export function scrollToPartner() {
+  document.getElementById(PARTNER_ANCHOR)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+
 const LINKS = [
   { href: '/', label: 'Home' },
   { href: '/about', label: 'About' },
@@ -53,6 +60,15 @@ export function Navbar() {
 
   useEffect(() => scrollY.on('change', (v) => setScrolled(v > 24)), [scrollY]);
   useEffect(() => setOpen(false), [pathname]);
+
+  // On the home page, scroll to the partner buttons instead of navigating.
+  const onPartnerClick = (e: React.MouseEvent) => {
+    setOpen(false);
+    if (pathname === '/') {
+      e.preventDefault();
+      scrollToPartner();
+    }
+  };
   useEffect(() => {
     document.body.style.overflow = open ? 'hidden' : '';
     return () => {
@@ -94,7 +110,8 @@ export function Navbar() {
           <div className="flex items-center gap-3">
             <ThemeToggle />
             <Link
-              href="/contact"
+              href={`/#${PARTNER_ANCHOR}`}
+              onClick={onPartnerClick}
               className="btn-gold hidden !px-5 !py-2.5 text-sm lg:inline-flex"
             >
               Partner with Spring
@@ -155,7 +172,7 @@ export function Navbar() {
                 transition={{ delay: 0.5, duration: 0.5 }}
                 className="mt-8"
               >
-                <Link href="/contact" className="btn-gold w-full">
+                <Link href={`/#${PARTNER_ANCHOR}`} onClick={onPartnerClick} className="btn-gold w-full">
                   Partner with Spring
                 </Link>
               </motion.div>
