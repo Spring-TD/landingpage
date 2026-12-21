@@ -12,11 +12,11 @@
           "subheading": "Seamless, scalable, and accessible. B2B infrastructure that delivers financial services into the hands of millions — faster, smarter, and without the red tape.",
           "cta": {
             "label": "For Financial Institutions",
-            "href": "https://dashboard.tryspring.io/signin"
+            "href": "https://www.buildwithplatter.io/signin"
           },
           "secondaryCta": {
             "label": "For Distributors",
-            "href": "https://www.buildwithplatter.io/signin"
+            "href": "https://dashboard.tryspring.io/signin"
           }
         },
         {
@@ -357,11 +357,11 @@
           "body": "Contact us — integration is fast, with setup starting at $1,500.",
           "cta": {
             "label": "For Financial Institutions",
-            "href": "https://dashboard.tryspring.io/signin"
+            "href": "https://www.buildwithplatter.io/signin"
           },
           "secondaryCta": {
             "label": "For Distributors",
-            "href": "https://www.buildwithplatter.io/signin"
+            "href": "https://dashboard.tryspring.io/signin"
           }
         }
       ]
